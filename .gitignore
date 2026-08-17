@@ -1,0 +1,5 @@
+# Crie o arquivo .gitignore
+echo "node_modules" > .gitignore
+echo ".env" >> .gitignore
+echo ".wwebjs_auth" >> .gitignore
+echo ".wwebjs_cache" >> .gitignore
